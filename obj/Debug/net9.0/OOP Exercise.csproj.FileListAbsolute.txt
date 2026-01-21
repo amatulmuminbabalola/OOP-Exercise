@@ -1,0 +1,14 @@
+C:\Users\HOME\Desktop\OOP Exercise\bin\Debug\net9.0\OOP Exercise.exe
+C:\Users\HOME\Desktop\OOP Exercise\bin\Debug\net9.0\OOP Exercise.deps.json
+C:\Users\HOME\Desktop\OOP Exercise\bin\Debug\net9.0\OOP Exercise.runtimeconfig.json
+C:\Users\HOME\Desktop\OOP Exercise\bin\Debug\net9.0\OOP Exercise.dll
+C:\Users\HOME\Desktop\OOP Exercise\bin\Debug\net9.0\OOP Exercise.pdb
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.AssemblyInfoInputs.cache
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.AssemblyInfo.cs
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.csproj.CoreCompileInputs.cache
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.dll
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\refint\OOP Exercise.dll
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.pdb
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\OOP Exercise.genruntimeconfig.cache
+C:\Users\HOME\Desktop\OOP Exercise\obj\Debug\net9.0\ref\OOP Exercise.dll
